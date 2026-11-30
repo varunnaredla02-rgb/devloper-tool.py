@@ -1,0 +1,362 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>TechNova Company Profile</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    color: #333;
+}
+
+/* Header */
+header {
+    background: #102a43;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    font-size: 35px;
+}
+
+/* Navigation */
+nav {
+    background: #243b55;
+    padding: 17px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #00e5ff;
+}
+
+/* Banner */
+.banner {
+    background: linear-gradient(120deg, #0077b6, #00b4d8);
+    color: white;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.banner h2 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+/* Sections */
+section {
+    padding: 45px 10%;
+}
+
+section h2 {
+    color: #0077b6;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    margin: 15px auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px #0002;
+    line-height: 1.8;
+}
+
+/* Services */
+.services {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.service {
+    background: white;
+    padding: 25px;
+    width: 220px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px #0002;
+}
+
+.service h3 {
+    color: #0077b6;
+    margin-bottom: 10px;
+}
+
+/* Founder */
+.founder {
+    text-align: center;
+    background: #eaf5ff;
+}
+
+.founder img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #0077b6;
+    margin-bottom: 15px;
+}
+
+/* Map */
+.map-box {
+    width: 100%;
+    height: 350px;
+    border: none;
+    border-radius: 12px;
+}
+
+/* Form */
+form {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px #0002;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0 18px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+button {
+    background: #0077b6;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #023e8a;
+}
+
+/* Footer */
+footer {
+    background: #102a43;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media(max-width: 650px) {
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    section {
+        padding: 30px 5%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Header -->
+<header>
+    <h1>TECHNOVA SOLUTIONS</h1>
+    <p>Innovation | Technology | Excellence</p>
+</header>
+
+<!-- Navigation -->
+<nav>
+    <a href="#home">Home</a>
+    <a href="#profile">Profile</a>
+    <a href="#details">Details</a>
+    <a href="#history">History</a>
+    <a href="#services">Services</a>
+    <a href="#founder">Founder</a>
+    <a href="#location">Location</a>
+    <a href="#contact">Queries</a>
+</nav>
+
+<!-- Home -->
+<div class="banner" id="home">
+    <h2>Welcome to TechNova Solutions</h2>
+    <p>Building a Better Future Through Technology</p>
+</div>
+
+<!-- Company Profile -->
+<section id="profile">
+    <h2>Company Profile</h2>
+
+    <div class="card">
+        <p>
+        TechNova Solutions is an innovative technology
+        company established in 2015. We provide software
+        development, web development, Artificial Intelligence
+        and digital solutions.
+        Our aim is to provide quality services and
+        customer satisfaction.
+        </p>
+    </div>
+
+    <div class="services">
+        <div class="service">
+            <h3>Our Mission</h3>
+            <p>To provide innovative technology solutions.</p>
+        </div>
+
+        <div class="service">
+            <h3>Our Vision</h3>
+            <p>To become a trusted global technology company.</p>
+        </div>
+
+        <div class="service">
+            <h3>Our Values</h3>
+            <p>Quality, honesty, teamwork and innovation.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Company Details -->
+<section id="details">
+    <h2>Company Details</h2>
+
+    <div class="card">
+        <p><b>Company Name:</b> TechNova Solutions</p>
+        <p><b>Founded:</b> 2015</p>
+        <p><b>Industry:</b> Information Technology</p>
+        <p><b>Founder:</b> Arun Kumar</p>
+        <p><b>Employees:</b> 250+</p>
+        <p><b>Email:</b> info@technova.com</p>
+        <p><b>Phone:</b> +91 9876543210</p>
+    </div>
+</section>
+
+<!-- History -->
+<section id="history">
+    <h2>Company History</h2>
+
+    <div class="card">
+        <p><b>2015:</b> Company established.</p>
+        <p><b>2018:</b> Expanded software development.</p>
+        <p><b>2021:</b> Introduced AI and cloud services.</p>
+        <p><b>2026:</b> Growing with new technologies.</p>
+    </div>
+</section>
+
+<!-- Services -->
+<section id="services">
+    <h2>Our Services</h2>
+
+    <div class="services">
+        <div class="service">
+            <h3>Web Development</h3>
+            <p>Creating modern websites.</p>
+        </div>
+
+        <div class="service">
+            <h3>Software Development</h3>
+            <p>Developing useful applications.</p>
+        </div>
+
+        <div class="service">
+            <h3>AI Solutions</h3>
+            <p>Providing intelligent solutions.</p>
+        </div>
+
+        <div class="service">
+            <h3>Cloud Services</h3>
+            <p>Cloud computing solutions.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Founder Profile -->
+<section class="founder" id="founder">
+    <h2>Meet Our Founder</h2>
+
+    <img src="founder.jpg" alt="Founder Photo">
+
+    <h3>Arun Kumar</h3>
+    <p>Founder and CEO</p>
+    <p>B.Tech in Computer Science</p>
+    <p>12 Years of Experience</p>
+</section>
+
+<!-- Company Location -->
+<section id="location">
+    <h2>Our Company Location</h2>
+
+    <div class="card">
+        <p><b>Address:</b> HITEC City, Hyderabad, Telangana, India</p>
+        <p><b>Working Hours:</b> Monday to Saturday, 9 AM - 6 PM</p>
+    </div>
+
+    <iframe
+        class="map-box"
+        src="https://www.google.com/maps?q=HITEC%20City%20Hyderabad&output=embed"
+        loading="lazy"
+        allowfullscreen>
+    </iframe>
+</section>
+
+<!-- Query Form -->
+<section id="contact">
+    <h2>Query Submission Form</h2>
+
+    <form action="#" method="post">
+
+        <label>Full Name:</label>
+        <input type="text" placeholder="Enter your name" required>
+
+        <label>Email:</label>
+        <input type="email" placeholder="Enter your email" required>
+
+        <label>Phone Number:</label>
+        <input type="tel" placeholder="Enter phone number">
+
+        <label>Query Type:</label>
+        <select required>
+            <option value="">Select Query</option>
+            <option>General Enquiry</option>
+            <option>Service Enquiry</option>
+            <option>Job Enquiry</option>
+            <option>Business Enquiry</option>
+        </select>
+
+        <label>Your Query:</label>
+        <textarea rows="5"
+        placeholder="Enter your query" required></textarea>
+
+        <button type="submit">Submit Query</button>
+        <button type="reset">Reset</button>
+
+    </form>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 TechNova Solutions</p>
+    <p>All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
