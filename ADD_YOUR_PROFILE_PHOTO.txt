@@ -1,0 +1,1 @@
+Add your profile photo to this folder and rename it profile.jpg. The website uses this filename.
